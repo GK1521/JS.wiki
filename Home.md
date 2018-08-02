@@ -1,1 +1,1 @@
-![2](image/1521.jpg)
+![2](https://github.com/GK1521/image/blob/master/1521.jpg)
